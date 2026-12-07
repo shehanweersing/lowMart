@@ -167,6 +167,3 @@ Set `COLLECTOR_STORAGE_MODE=local` in `.env` if you want to test collection with
 
 ---
 
-## Disclaimer
-
-Prices, discounts, and stock availability are collected periodically from public supermarket websites and may change without notice. Always verify the final price and availability directly with the supermarket before purchasing.
