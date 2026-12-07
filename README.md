@@ -1,5 +1,5 @@
 # LowMart
-www.findme.ninja
+Visit the website at [www.findme.ninja](https://www.findme.ninja)
 <img width="1051" height="620" alt="image" src="https://github.com/user-attachments/assets/9708ee8b-1582-4cb0-ae5f-4174fe31755f" />
 
 
