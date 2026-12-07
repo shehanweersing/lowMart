@@ -1,5 +1,7 @@
 # LowMart
 www.findme.ninja
+![Uploading image.png…]()
+
 
 LowMart LK is a supermarket price comparison platform for Sri Lankan consumers. It collects publicly listed shelf prices, pack sizes, and availability from major Sri Lankan supermarket websites and presents side-by-side comparisons in LKR (`Rs.`) so shoppers can check prices before visiting a store.
 
