@@ -158,12 +158,5 @@ Set `COLLECTOR_STORAGE_MODE=local` in `.env` if you want to test collection with
 
 ---
 
-## Current Limitations
 
-- **Retailer Rate Limits:** Public storefronts (notably SPAR's Shopify endpoint) can return HTTP 429 rate-limit responses, which temporarily places that integration into `maintenance` status until a subsequent scheduled run succeeds.
-- **Conservative Cross-Store Matching:** Many products exist in only one supermarket's catalog or lack shared barcodes, so only verified identical matches appear in side-by-side comparisons.
-- **Client-Side Hash Navigation:** In-app views sync with `window.history` using hash state (`#compare`, `#search`, `#details`), so direct deep-linking to individual product URLs is not implemented.
-- **.NET 10 Requirement:** Building or testing `src/collector` locally requires the .NET 10 SDK; earlier SDKs (such as .NET 8) will fail with `NETSDK1045`.
-
----
 
